@@ -1,0 +1,13 @@
+CONTRATO DE PRESTAÇÃO DE SERVIÇOS (documento fictício para demonstração)
+
+CONTRATANTE: Alfa Comércio Ltda., inscrita no CNPJ sob o nº 11.222.333/0001-81, representada por João da Silva, CPF 111.444.777-35, e-mail joao.silva@alfa.example.
+
+CONTRATADA: Beta Tecnologia Ltda., inscrita no CNPJ sob o nº 11.444.777/0001-62.
+
+Cláusula 1ª. O valor total do contrato é de R$ 48.000,00 (quarenta e oito mil reais), pagos em 12 parcelas mensais.
+
+Cláusula 2ª. O prazo de vigência é de 12 (doze) meses, com início em 01/02/2026.
+
+Cláusula 3ª. Em caso de rescisão antecipada, aplica-se multa de 10% sobre o valor restante do contrato.
+
+Cláusula 4ª. Fica eleito o foro da comarca de São Paulo, para dirimir quaisquer controvérsias.
